@@ -38,7 +38,7 @@ Works seamlessly with your AI stack:
 
 - **Website**: [tokvera.org](https://tokvera.org)
 - **Documentation**: [docs](https://tokvera.org/docs)
-- **Dashboard**: [app.tokvera.org](https://app.tokvera.org)
+- **Dashboard**: [tokvera.org](https://tokvera.org)
 - **Contact**: hello@tokvera.org
 
 ## 💡 Get Started
